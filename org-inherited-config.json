@@ -1,0 +1,8 @@
+{
+  "extends": [
+    "config:recommended"
+  ],
+  "onboarding": false,
+  "requireConfig": "optional",
+  "maxMajorIncrement": 1
+}
