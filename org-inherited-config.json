@@ -1,8 +1,14 @@
 {
   "extends": [
-    "config:recommended"
+    "config:recommended",
+    "security:openssf-scorecard"
+  ],
+  "timezone": "Asia/Tokyo",
+  "labels": [
+    "dependencies"
   ],
   "onboarding": false,
   "requireConfig": "optional",
-  "maxMajorIncrement": 1
+  "maxMajorIncrement": 1,
+  "osvVulnerabilityAlerts": true
 }
